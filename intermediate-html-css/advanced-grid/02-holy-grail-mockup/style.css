@@ -123,3 +123,7 @@
   display: grid;
   align-items: center;
 }
+
+.logo {
+    justify-self: start;
+}
