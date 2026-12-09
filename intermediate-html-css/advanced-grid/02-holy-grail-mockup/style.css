@@ -29,10 +29,6 @@
 .menu ul {
   font-size: 16px;
   list-style-type: none;
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  height: 100%;
-  align-content: center;
 }
 
 .sidebar {
@@ -101,4 +97,16 @@
 .footer p {
   font-size: 13px;
   font-weight: normal;
+}
+
+.menu ul {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  height: 100%;
+  align-content: center;
+}
+
+.nav ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
 }
