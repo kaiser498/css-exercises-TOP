@@ -34,6 +34,9 @@
 .sidebar {
   background-color: #c50208;
   grid-area: 2 / 1 / 4 / 2;
+  display: grid;
+  grid-auto-rows: 1fr;
+  gap: 50px;
 }
 
 .sidebar .photo {
@@ -109,4 +112,10 @@
 .nav ul {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
+}
+
+.side-content,
+.photo {
+  display: grid;
+  align-items: center;
 }
